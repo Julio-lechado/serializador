@@ -31,7 +31,7 @@ namespace serializacion2
         {
            
 
-
+            Console.ReadLine("hola mundo");
 
         }
     }
